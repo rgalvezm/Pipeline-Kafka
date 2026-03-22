@@ -1,0 +1,18 @@
+{
+  "name": "csv-source",
+  "config": {
+    "connector.class": "com.github.jcustenborder.kafka.connect.spooldir.SpoolDirCsvSourceConnector",
+    "tasks.max": "1",
+    "input.path": "/data/input",
+    "finished.path": "/data/finished",
+    "error.path": "/data/error",
+    "input.file.pattern": ".*\\.csv",
+    "topic": "trx-fraud-transactions",
+    "csv.first.row.as.header": "true",
+    "csv.separator.char": 44,
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "false",
+    "key.converter": "org.apache.kafka.connect.storage.StringConverter",
+    "schema.generation.enabled": "true"
+  }
+}

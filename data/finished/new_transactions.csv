@@ -1,0 +1,3 @@
+transaction_id,account_id,amount,timestamp,location
+TXN_000010,ACC_100,25000,2026-03-11T21:00:00,Lima
+TXN_000011,ACC_200,3000,2026-03-11T21:01:00,Bogota
